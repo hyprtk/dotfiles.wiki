@@ -6,6 +6,10 @@ layer-shell protocol. It hosts app launchers, workspaces, a task list, system
 monitoring, a system tray, quick settings and a built-in notification centre —
 all themed live from your pywal16 palette (`installer/hyprtk-bar/README.md:1`).
 
+> **Full bar documentation lives in its own wiki:**
+> **[hyprtk-bar wiki ↗](https://github.com/hyprtk/hyprtk-bar/wiki)** — modules,
+> configuration, theming, menus, notifications, the tray and the system monitor.
+
 ---
 
 ## Features
@@ -140,3 +144,4 @@ The keybindings call small launcher scripts installed to `~/.local/bin`:
 - **[Theming and pywal16](Theming-and-pywal16)** — the palette the bar follows
 - **[Keybindings](Keybindings)** — how to open the menus
 - **[Hyprland Configuration](Hyprland-Configuration)** — the autostart entry
+- **[hyprtk-bar wiki ↗](https://github.com/hyprtk/hyprtk-bar/wiki)** — the bar's full docs

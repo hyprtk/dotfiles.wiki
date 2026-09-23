@@ -18,3 +18,7 @@
 - [Installer Internals](Installer-Internals)
 - [Package-Manager Abstraction](Package-Manager-Abstraction)
 - [Source Builds](Source-Builds)
+
+**Companion wikis**
+- [hyprtk-bar wiki ↗](https://github.com/hyprtk/hyprtk-bar/wiki)
+- [hyprtk-usb repo ↗](https://github.com/hyprtk/hyprtk-usb)

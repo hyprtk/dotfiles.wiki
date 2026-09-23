@@ -83,6 +83,21 @@ See **[Installation](Installation)** for a step-by-step walkthrough and
 
 ---
 
+## Companion wikis
+
+hyprtk is a small suite; this repo is the installer and desktop config, but two
+companion projects are documented in their own wikis:
+
+| Project | What it is | Docs |
+| --- | --- | --- |
+| **hyprtk-bar** | The GTK3 taskbar, start/arc menus and notification centre | **[hyprtk-bar wiki ↗](https://github.com/hyprtk/hyprtk-bar/wiki)** |
+| **hyprtk-usb** | Write a hyprtk ISO to a USB stick (+ persistence) | [repository ↗](https://github.com/hyprtk/hyprtk-usb) |
+
+Within this wiki, see **[hyprtk-bar](hyprtk-bar)** and **[hyprtk-usb](hyprtk-usb)**
+for how the dotfiles vendor and install them.
+
+---
+
 ## License
 
 [GPL-2.0](https://github.com/hyprtk/dotfiles/blob/main/LICENSE)

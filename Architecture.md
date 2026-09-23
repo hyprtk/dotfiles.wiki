@@ -130,3 +130,4 @@ A full phase-by-phase walkthrough is in **[Installation](Installation)**.
 - **[Installation](Installation)** — the practical path
 - **[Supported Distributions](Supported-Distributions)** — the matrix and gotchas
 - **[Troubleshooting](Troubleshooting)** — verification harnesses
+- **[hyprtk-bar wiki ↗](https://github.com/hyprtk/hyprtk-bar/wiki)** — the vendored bar's own docs
