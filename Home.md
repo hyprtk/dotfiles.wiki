@@ -41,6 +41,7 @@ See **[Installation](Installation)** for a step-by-step walkthrough and
 | **Editor** | Neovim (Vim fallback) |
 | **App launcher** | Rofi (plus the in-bar start menu) |
 | **Status bar** | [hyprtk-bar](hyprtk-bar) — pywal-themed taskbar with built-in menus |
+| **Desktop widgets** | Free-floating clock, weather, audio visualizer, hard disks, network, CPU/RAM and system info — drag to place, snap into groups, pywal-themed |
 | **Theming** | pywal16 (bundled), live, from your wallpaper |
 | **Wallpaper** | Matuwall film-strip picker + rofi list + random (awww daemon) |
 | **Screenshots** | grim & slurp |

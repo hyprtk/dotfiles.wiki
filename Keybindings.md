@@ -83,6 +83,20 @@ that file — it is the source of truth.
 
 ---
 
+## Desktop widgets
+
+| Key | Action |
+| --- | --- |
+| `Super + Shift + mouse:272` (left) | Move a desktop widget — drop it near another to **snap** them into a group |
+
+> Desktop widgets are the free-floating clock / weather / visualizer / disks /
+> network / CPU-RAM / sysinfo surfaces owned by the bar. `Super + left mouse`
+> stays window-drag; the widget move is compositor-side — a Hyprland bind runs
+> `hyprtk-bar-widget-move.sh` (see **[hyprtk-bar](hyprtk-bar)** and the
+> [bar wiki's Desktop Widgets page ↗](https://github.com/hyprtk/hyprtk-bar/wiki/Desktop-Widgets)).
+
+---
+
 ## Passthrough submap (VMs)
 
 `Super + Shift + P` enters the `passthru` submap so the **Super key passes

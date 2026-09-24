@@ -30,6 +30,10 @@ all themed live from your pywal16 palette (`installer/hyprtk-bar/README.md:1`).
 - **Quick settings** — Wi-Fi / Bluetooth toggles, volume slider with mute,
   brightness slider (auto-hidden when no backlight exists).
 - **System monitor** — live CPU, RAM and disk readouts with warning levels.
+- **Desktop widgets** — free-floating clock, weather, audio visualizer, hard
+  disks, network, CPU/RAM and system info, dragged into place with
+  `Super + Shift + left mouse` and **snapped into groups** with a uniform cell;
+  they keep clear of the bar and follow the pywal palette.
 - **Show-desktop sliver** — a slim strip that minimises/restores every window on
   the active workspace.
 - **Multi-monitor** — one bar per monitor; tray and notification daemon stay on
@@ -40,6 +44,21 @@ all themed live from your pywal16 palette (`installer/hyprtk-bar/README.md:1`).
 - **Arc menu** — a FAB in a screen corner that fans its items out on click
   (`Super + Ctrl + M`).
 - **Floating settings window** — drag by the header, change everything live.
+
+---
+
+## Desktop widgets
+
+The bar also owns a set of **free-floating desktop widgets** — clock, weather,
+audio visualizer, hard disks, network, processor / RAM and system info — as
+layer-shell surfaces independent of the bar itself. Move one with
+`Super + Shift + left mouse`; drop it near another to **snap** them into a
+horizontal / vertical group with a uniform size and content scaled to fit. They
+theme from pywal and are clamped so they never overlay the bar. Configured from
+the settings window's **Widgets** page.
+
+> Full details in the bar wiki:
+> **[Desktop Widgets ↗](https://github.com/hyprtk/hyprtk-bar/wiki/Desktop-Widgets)**.
 
 ---
 
@@ -135,6 +154,7 @@ The keybindings call small launcher scripts installed to `~/.local/bin`:
 | `hyprtk-bar-menu-toggle.sh` | `Super + Space` | Toggle the start menu |
 | `hyprtk-bar-arc-toggle.sh` | `Super + Ctrl + M` | Toggle the arc menu |
 | `hyprtk-bar-clipboard-toggle.sh` | `Super + Ctrl + C` | Toggle clipboard history |
+| `hyprtk-bar-widget-move.sh` | `Super + Shift + left mouse` | Start/stop a desktop-widget move (writes the bar's move FIFO) |
 | `appsmenu.sh` | `Super + D` / `Super + Ctrl + Return` | Rofi app menu |
 
 ---
