@@ -4,8 +4,8 @@
 
 A single installer for a fully themed **Hyprland (Wayland)** desktop on **any Linux
 distribution** — with **XFCE (Xorg)** kept as a safety net. One wallpaper drives
-every colour on screen via **pywal16** (bundled): the bar, rofi, the app menu,
-the lock screen and even your icons all stay in sync.
+every colour on screen via **pywal16** (bundled): the bar, the app launcher,
+the file manager, the editor, the lock screen and even your icons all stay in sync.
 
 `Arch` · `Archbang` · `Archcraft` · `Archman` · `BSLX` · `CachyOS` · `EndeavourOS` · `Garuda` · `Kiro` · `Manjaro` · `RebornOS` · `Debian/Ubuntu` · `Fedora/RHEL` · `openSUSE` · `Void` · `Alpine` · `Gentoo` · `NixOS`
 
@@ -102,3 +102,23 @@ for how the dotfiles vendor and install them.
 ## License
 
 [GPL-2.0](https://github.com/hyprtk/dotfiles/blob/main/LICENSE)
+
+---
+
+## Part of the hyprtk suite
+
+hyprtk is one desktop kept in seven repositories — this wiki documents one of
+them, and every project installs or configures part of the same pywal-themed,
+Arch-first Hyprland setup:
+
+| project | what it is |
+| --- | --- |
+| [**dotfiles**](https://github.com/hyprtk/dotfiles) | the desktop itself: the any-distro installer, the Hyprland Lua config, themes and 60+ scripts |
+| [**hyprtk-bar-qt**](https://github.com/hyprtk/hyprtk-bar-qt) | the Qt6/QML (Quickshell) bar: launcher, notifications, tray, quick settings, desktop widgets |
+| [**hyprtk-fm**](https://github.com/hyprtk/hyprtk-file-manager) | the Qt6/QML file manager — default for `Super+F` and `inode/directory` |
+| [**hyprtk-editor**](https://github.com/hyprtk/hyprtk-editor) | the Qt Quick text editor — default for `text/plain` and `text/markdown` |
+| [**config-manager**](https://github.com/hyprtk/hyprtk-hyprland-config-manager) | the Hyprland settings GUI, opened from the bar's Settings |
+| [**hyprtk-usb**](https://github.com/hyprtk/hyprtk-usb) | writes a hyprtk ISO to a USB stick, with optional persistence |
+| [**Hyprtk-ISO-Creator**](https://github.com/hyprtk/Hyprtk-ISO-Creator) | builds the installable ISO: `airootfs`, package lists, first-run seed |
+
+Wikis: [dots wiki](https://github.com/hyprtk/dotfiles/wiki) · [bar-qt wiki](https://github.com/hyprtk/hyprtk-bar-qt/wiki) · [file-manager wiki](https://github.com/hyprtk/hyprtk-file-manager/wiki)

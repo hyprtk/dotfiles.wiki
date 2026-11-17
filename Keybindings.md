@@ -12,10 +12,10 @@ that file — it is the source of truth.
 | --- | --- | --- |
 | `Super + Return` | Terminal | `alacritty` |
 | `Super + Space` | Start menu (in-bar) | `hyprtk-bar-menu-toggle.sh` |
-| `Super + D` | App menu (rofi) | `appsmenu.sh` |
+| `Super + D` | App launcher (in-bar) | `hyprtk-bar-qt-launcher-toggle` |
 | `Super + Q` | Close window | `window.close` |
 | `Super + M` | Toggle fullscreen | `window.fullscreen` |
-| `Super + F` | File manager | `thunar` |
+| `Super + F` | File manager (**hyprtk-fm**, Thunar fallback) | `hyprtk-fm` |
 | `Super + B` | Brave | `brave` |
 | `Super + Ctrl + B` | Chromium | `chromium` |
 | `Super + X` | Exit session | `exit` |
@@ -46,7 +46,7 @@ that file — it is the source of truth.
 | --- | --- | --- |
 | `Super + W` | Matuwall film-strip picker | `matuwall-toggle.sh` |
 | `Super + Shift + W` | Random wallpaper | `updatewal-awww.sh` |
-| `Super + Ctrl + W` | Wallpaper list (rofi) | `wallpaper-awww.sh` |
+| `Super + Ctrl + W` | Wallpaper list (gum picker) | `wallpaper-awww.sh` |
 | `Super + Ctrl + C` | Clipboard history (bar) | `hyprtk-bar-clipboard-toggle.sh` |
 | `Super + Ctrl + M` | Arc menu (bar FAB) | `hyprtk-bar-arc-toggle.sh` |
 

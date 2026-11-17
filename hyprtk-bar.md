@@ -1,5 +1,11 @@
 # hyprtk-bar
 
+> **Retired.** The GTK3 `hyprtk-bar` was replaced by **hyprtk-bar-qt**
+> (Qt6/QML on Quickshell). This page is kept for history — see the
+> [hyprtk-bar-qt wiki ↗](https://github.com/hyprtk/hyprtk-bar-qt/wiki)
+> and the [repository ↗](https://github.com/hyprtk/hyprtk-bar-qt).
+
+
 **hyprtk-bar** is the centrepiece of the desktop: a modern, feature-complete
 taskbar for the Hyprland Wayland compositor, built with GTK3 and the
 layer-shell protocol. It hosts app launchers, workspaces, a task list, system

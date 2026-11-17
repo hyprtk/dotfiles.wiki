@@ -27,7 +27,7 @@ flowchart LR
     W["Wallpaper<br>assets/Wallpapers/default.png"] --> P["wal (pywal16)<br>extract palette"]
     P --> C["~/.cache/wal/<br>colors.json + rendered templates"]
     C --> H["colors-hyprland.lua → window borders"]
-    C --> R["colors-rofi-pywal.rasi → rofi"]
+    C --> R["colors-rofi-pywal.rasi → legacy (rofi retired)"]
     C --> S["swaylock-config → lock screen"]
     C --> M["matuwall-config.toml → wallpaper picker"]
     C --> B["hyprtk-bar live palette"]
@@ -61,7 +61,7 @@ Templates live in `configs/wal/templates/` and are rendered into
 | --- | --- | --- |
 | `colors-hyprland.lua` | `~/.cache/wal/colors-hyprland.lua` | `hypr/window.lua` border colours |
 | `colors-hyprland.conf` | `~/.cache/wal/hyprland-colors.conf` | legacy conf consumers |
-| `colors-rofi-pywal.rasi` | rofi theme | rofi launcher |
+| `colors-rofi-pywal.rasi` | rofi theme | legacy — rofi was replaced by the in-bar launcher |
 | `colors-waybar.css` | `@define-color` block | hyprtk-bar / waybar CSS |
 | `colors-wlogout.css` | wlogout CSS | logout screen |
 | `matuwall-config.toml` | `~/.cache/wal/matuwall-config.toml` | matuwall picker |
@@ -89,7 +89,7 @@ The daemon is **awww** (the renamed `swww`), installed by the installer via
 | --- | --- | --- |
 | **Matuwall** | Film-strip picker of installed wallpapers | `Super + W` |
 | **Random wallpaper** | `updatewal-awww.sh` picks one and re-themes | `Super + Shift + W` |
-| **Wallpaper list** | rofi list of wallpapers | `Super + Ctrl + W` |
+| **Wallpaper list** | gum picker of installed wallpapers | `Super + Ctrl + W` |
 
 When the wallpaper changes, `hypr/scripts/wal-watcher.sh` watches `awww query`,
 runs `wal -i … -n -q`, copies the rendered colours where needed, reloads
@@ -115,10 +115,11 @@ sequenceDiagram
 
 ## What the bar owns
 
-All system theming — wallpaper, pywal, rofi, icons, swaylock, SDDM/GRUB — now
-lives in **hyprtk-bar**'s **Theme Manager**, opened from the wallpaper glyph in
-the bar (`README.md:134`). It re-themes live from the pywal palette with no bar
-restart. See **[hyprtk-bar](hyprtk-bar)**.
+All system theming — wallpaper, pywal, icons, swaylock, SDDM/GRUB — now lives
+in **hyprtk-bar-qt**'s **Theme Manager**, opened from the wallpaper glyph in the
+bar (`README.md:134`). It re-themes live from the pywal palette with no bar
+restart. See the **[hyprtk-bar-qt wiki ↗](https://github.com/hyprtk/hyprtk-bar-qt/wiki)**
+and the retired-bar page **[hyprtk-bar](hyprtk-bar)**.
 
 ---
 
