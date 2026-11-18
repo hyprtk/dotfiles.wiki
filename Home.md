@@ -1,3 +1,5 @@
+<p align="center"><img src="hyprtk-banner.png" alt="hyprtk dots — part of the hyprtk suite" width="100%" /></p>
+
 # hyprtk dots
 
 **Any distro. One install. One pywal-powered theme.**

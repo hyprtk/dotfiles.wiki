@@ -1,3 +1,5 @@
+<img src="hyprtk-icon.png" width="44" alt="hyprtk" />
+
 ### hyprtk dots
 
 **Onboarding**
