@@ -94,6 +94,12 @@ apps are documented in their own repositories and wikis:
 | --- | --- | --- |
 | **hyprtk-bar-qt** | The Qt6/QML taskbar: launcher, quick settings, tray, notifications, desktop widgets | **[wiki ↗](https://github.com/hyprtk/hyprtk-bar-qt/wiki)** |
 | **hyprtk-file-manager** | The file manager (`Super+F`), Quickshell + Python | **[wiki ↗](https://github.com/hyprtk/hyprtk-file-manager/wiki)** |
+| **hyprtk-term** | The terminal (`Super+Return`), libvterm core | **[wiki ↗](https://github.com/hyprtk/hyprtk-term/wiki)** |
+| **hyprtk-editor** | The text editor (`Super+E`) | **[wiki ↗](https://github.com/hyprtk/hyprtk-editor/wiki)** |
+| **hyprtk-calc** | The calculator | **[wiki ↗](https://github.com/hyprtk/hyprtk-calc/wiki)** |
+| **hyprtk-shot** | Screenshot overlay: annotate, pin, slurp | **[wiki ↗](https://github.com/hyprtk/hyprtk-shot/wiki)** |
+| **hyprtk-rec** | Screen recorder: HUD, audio, replay, GIF | **[wiki ↗](https://github.com/hyprtk/hyprtk-rec/wiki)** |
+| **hyprtk-system-manager** | `hyprtk-settings`: displays, users, network, power, privacy | **[wiki ↗](https://github.com/hyprtk/hyprtk-system-manager/wiki)** |
 | **hyprtk-usb** | Write a hyprtk ISO to a USB stick (+ persistence) | [repository ↗](https://github.com/hyprtk/hyprtk-usb) |
 
 The GTK3 `hyprtk-bar` is retired and archived; `hyprtk-bar-qt` replaced it in
@@ -129,4 +135,4 @@ Arch-first Hyprland setup:
 | [**hyprtk-usb**](https://github.com/hyprtk/hyprtk-usb) | writes a hyprtk ISO to a USB stick, with optional persistence |
 | [**Hyprtk-ISO-Creator**](https://github.com/hyprtk/Hyprtk-ISO-Creator) | builds the installable ISO: `airootfs`, package lists, first-run seed |
 
-Wikis: [dots wiki](https://github.com/hyprtk/dotfiles/wiki) · [bar-qt wiki](https://github.com/hyprtk/hyprtk-bar-qt/wiki) · [file-manager wiki](https://github.com/hyprtk/hyprtk-file-manager/wiki)
+Wikis: [dots](https://github.com/hyprtk/dotfiles/wiki) · [bar-qt](https://github.com/hyprtk/hyprtk-bar-qt/wiki) · [file-manager](https://github.com/hyprtk/hyprtk-file-manager/wiki) · [terminal](https://github.com/hyprtk/hyprtk-term/wiki) · [editor](https://github.com/hyprtk/hyprtk-editor/wiki) · [calculator](https://github.com/hyprtk/hyprtk-calc/wiki) · [screenshot](https://github.com/hyprtk/hyprtk-shot/wiki) · [recorder](https://github.com/hyprtk/hyprtk-rec/wiki) · [system manager](https://github.com/hyprtk/hyprtk-system-manager/wiki)
