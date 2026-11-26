@@ -41,16 +41,16 @@ See **[Installation](Installation)** for a step-by-step walkthrough and
 | **Fallback** | XFCE stays installed as an Xorg safety net |
 | **Terminal** | Alacritty + starship prompt |
 | **Editor** | Neovim (Vim fallback) |
-| **App launcher** | Rofi (plus the in-bar start menu) |
-| **Status bar** | [hyprtk-bar](hyprtk-bar) — pywal-themed taskbar with built-in menus |
+| **App launcher** | The bar's own launcher (search, run, files, windows, categories) |
+| **Status bar** | [hyprtk-bar-qt](https://github.com/hyprtk/hyprtk-bar-qt) — Qt6/QML taskbar: launcher, quick settings, tray, notifications, desktop widgets |
 | **Desktop widgets** | Free-floating clock, weather, audio visualizer, hard disks, network, CPU/RAM and system info — drag to place, snap into groups, pywal-themed |
 | **Theming** | pywal16 (bundled), live, from your wallpaper |
-| **Wallpaper** | Matuwall film-strip picker + rofi list + random (awww daemon) |
+| **Wallpaper** | The bar's Themer (wallpaper grid + pywal) and matuwall's film-strip picker (awww daemon) |
 | **Screenshots** | grim & slurp |
 | **Screen recording** | wf-recorder |
 | **Clipboard** | cliphist |
 | **Screen lock** | swaylock-effects (swaylock on non-Arch) |
-| **Files** | Thunar |
+| **Files** | hyprtk-fm (`Super+F`), Thunar kept as a fallback |
 | **USB writer** | [hyprtk-usb](hyprtk-usb) — write a hyprtk ISO to a USB stick (+ optional persistence) |
 
 ---
@@ -72,7 +72,6 @@ See **[Installation](Installation)** for a step-by-step walkthrough and
 | **[Keybindings](Keybindings)** | Every keybinding shipped with the dotfiles |
 | **[Hyprland Configuration](Hyprland-Configuration)** | The Lua config modules: input, monitors, windowrules, autostart |
 | **[Theming and pywal16](Theming-and-pywal16)** | How one wallpaper recolours the whole desktop |
-| **[hyprtk-bar](hyprtk-bar)** | The status bar, start menu, arc menu and notification center |
 | **[hyprtk-usb](hyprtk-usb)** | Writing a hyprtk ISO to a USB stick |
 | **[Troubleshooting](Troubleshooting)** | Common gotchas, manual gaps and verification |
 
@@ -88,16 +87,18 @@ See **[Installation](Installation)** for a step-by-step walkthrough and
 
 ## Companion wikis
 
-hyprtk is a small suite; this repo is the installer and desktop config, but two
-companion projects are documented in their own wikis:
+hyprtk is a suite; this repo is the installer and desktop configuration. The
+apps are documented in their own repositories and wikis:
 
 | Project | What it is | Docs |
 | --- | --- | --- |
-| **hyprtk-bar** | The GTK3 taskbar, start/arc menus and notification centre | **[hyprtk-bar wiki ↗](https://github.com/hyprtk/hyprtk-bar/wiki)** |
+| **hyprtk-bar-qt** | The Qt6/QML taskbar: launcher, quick settings, tray, notifications, desktop widgets | **[wiki ↗](https://github.com/hyprtk/hyprtk-bar-qt/wiki)** |
+| **hyprtk-file-manager** | The file manager (`Super+F`), Quickshell + Python | **[wiki ↗](https://github.com/hyprtk/hyprtk-file-manager/wiki)** |
 | **hyprtk-usb** | Write a hyprtk ISO to a USB stick (+ persistence) | [repository ↗](https://github.com/hyprtk/hyprtk-usb) |
 
-Within this wiki, see **[hyprtk-bar](hyprtk-bar)** and **[hyprtk-usb](hyprtk-usb)**
-for how the dotfiles vendor and install them.
+The GTK3 `hyprtk-bar` is retired and archived; `hyprtk-bar-qt` replaced it in
+v1.5.0. Within this wiki, see **[hyprtk-usb](hyprtk-usb)** for how the dotfiles
+vendor and install it.
 
 ---
 

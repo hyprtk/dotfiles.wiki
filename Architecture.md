@@ -10,13 +10,20 @@ distribution. For the *why* behind individual mechanisms, follow the links into
 
 ## The suite
 
-hyprtk is three projects:
+hyprtk is one desktop kept in twelve repositories; this one is the
+orchestrator.
 
 | Project | Role | Relationship |
 | --- | --- | --- |
 | **[dotfiles](https://github.com/hyprtk/dotfiles)** (this repo) | The installer + Hyprland config + per-app configs | The orchestrator |
-| **[hyprtk-bar](hyprtk-bar)** | GTK3 layer-shell taskbar, start/arc menus, notification centre | **Vendored** into `installer/hyprtk-bar/` |
+| **[hyprtk-bar-qt](https://github.com/hyprtk/hyprtk-bar-qt)** | Qt6/QML (Quickshell) bar: launcher, quick settings, tray, notifications, desktop widgets | **Vendored** into `installer/hyprtk-bar-qt/` (it also vendors the file manager and terminal) |
+| **[hyprtk-file-manager](https://github.com/hyprtk/hyprtk-file-manager)** · **[hyprtk-term](https://github.com/hyprtk/hyprtk-term)** | File manager (`Super+F`) and terminal (`Super+Return`) | **Vendored** into `installer/hyprtk-file-manager/` and `installer/hyprtk-term/` |
 | **[hyprtk-usb](hyprtk-usb)** | Write a hyprtk ISO to a USB stick | **Vendored** into `installer/standalone/` + `installer/hyprtk-usb/` |
+
+The rest of the suite — editor, calculator, screenshot, recorder, system manager,
+config manager and the ISO creator — is installed by `1-install.sh` from the
+vendored copies in `installer/`. The GTK3 `hyprtk-bar` is retired and archived;
+`hyprtk-bar-qt` replaced it in v1.5.0.
 
 ```mermaid
 graph TD
@@ -31,7 +38,7 @@ graph TD
     I --> HYPR
     I --> CFG
     I --> AST
-    BAR["hyprtk-bar<br>(vendored)"] --> I
+    BAR["hyprtk-bar-qt<br>(vendored)"] --> I
     USB["hyprtk-usb<br>(vendored)"] --> I
     HYPR -. "symlink" .-> HOME["~/.config/hypr"]
     CFG -. "symlink" .-> HOME2["~/.config/*"]
@@ -48,12 +55,14 @@ graph TD
 | `installer/scripts/` | Portability layer (`pkgmanager.sh`, `library.sh`), source builds, misc helpers |
 | `installer/steps/` | Per-distro hooks for the 11 Arch-based distros (`arch.sh`, `garuda.sh`, …) |
 | `installer/standalone/` | Vendored single-file binaries (`gum`, `hyprtk-usb`, `oh-my-posh`, `papirus-folders`, …) symlinked to `~/.local/bin` |
-| `installer/hyprtk-bar/` | Vendored [hyprtk-bar](hyprtk-bar) source + `install.sh` |
+| `installer/hyprtk-bar-qt/` | Vendored [hyprtk-bar-qt](https://github.com/hyprtk/hyprtk-bar-qt) shell + `install.sh` |
+| `installer/hyprtk-file-manager/`, `installer/hyprtk-term/` | Vendored file manager and terminal |
+| `installer/hyprtk-{editor,calc,shot,rec,system-manager}/` | Vendored suite apps installed by `1-install.sh` |
 | `installer/hyprtk-usb/` | Vendored [hyprtk-usb](hyprtk-usb) package + GUI `install.sh` |
 | `installer/os-release/` | Per-distro `os-release-*` branding files |
 | `installer/scripts/verify/` | T1/T2/T3 test harnesses (gitignored) |
 | `hypr/` | Hyprland **Lua** config modules + `packages/*.sh` (native package lists) + `scripts/` |
-| `configs/` | Per-app configs (alacritty, rofi, nvim, gtk, swaylock, …) symlinked into `~/.config` |
+| `configs/` | Per-app configs (alacritty, nvim, gtk, swaylock, …) symlinked into `~/.config` |
 | `configs/wal/templates/` | pywal16 templates — see [Theming and pywal16](Theming-and-pywal16) |
 | `distro/` | Per-distro READMEs and `.zshrc` overlays |
 | `assets/` | Fonts, Papirus icons, GTK themes, wallpapers, boot splash, screenshots |
@@ -104,7 +113,7 @@ flowchart TD
     A --> E["source builds<br>awww · hyprland · srcapps"]
     A --> F["pywal16<br>(bundled in bar)"]
     A --> G["configs/* → ~/.config<br>(symlinks)"]
-    A --> H["hyprtk-bar · hyprtk-usb<br>(vendored installers)"]
+    A --> H["hyprtk-bar-qt · hyprtk-usb<br>(vendored installers)"]
 ```
 
 A full phase-by-phase walkthrough is in **[Installation](Installation)**.
@@ -121,7 +130,7 @@ A full phase-by-phase walkthrough is in **[Installation](Installation)**.
 | Understand what gets built from source | [Source Builds](Source-Builds) |
 | Change the look | [Theming and pywal16](Theming-and-pywal16) |
 | Change keybinds | [Keybindings](Keybindings) |
-| Work on the bar | [hyprtk-bar](hyprtk-bar) |
+| Work on the bar | [hyprtk-bar-qt](https://github.com/hyprtk/hyprtk-bar-qt) |
 
 ---
 
@@ -130,4 +139,4 @@ A full phase-by-phase walkthrough is in **[Installation](Installation)**.
 - **[Installation](Installation)** — the practical path
 - **[Supported Distributions](Supported-Distributions)** — the matrix and gotchas
 - **[Troubleshooting](Troubleshooting)** — verification harnesses
-- **[hyprtk-bar wiki ↗](https://github.com/hyprtk/hyprtk-bar/wiki)** — the vendored bar's own docs
+- **[hyprtk-bar-qt wiki ↗](https://github.com/hyprtk/hyprtk-bar-qt/wiki)** — the vendored bar's own docs
