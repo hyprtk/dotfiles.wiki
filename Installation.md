@@ -73,14 +73,14 @@ collected and reported truthfully at the end rather than printing a false `OK`
 | 12 | **Wallpaper daemon** | `awww-install.sh` then `awww-wrapper.sh` |
 | 13 | **Hyprland ≥ 0.55** | `hyprland-src-install.sh` builds it from source where the distro is too old |
 | 14 | **Source-built apps** | `srcapps-install.sh` (gtk4-layer-shell, swappy, nwg-look, starship, …) |
-| 15 | **pywal16** | Provisions the bundled pywal16 from hyprtk-bar (`--wal-only`) |
+| 15 | **pywal16** | Provisions the bundled pywal16 from hyprtk-bar-qt (`--wal-only`) |
 | 16 | **Root icons** | Papirus icons for the root account |
 | 17 | **pywal init** | Renders the palette from `assets/Wallpapers/default.png` and sets the wallpaper |
 | 18 | **Hyprland config** | Confirms, then enables Bluetooth, cleans cross-desktop autostart, os-release branding, Cockpit, Samba |
 | 19 | **Dotfiles** | Symlinks every `configs/*` and `hypr/` entry into `~/.config` (see below) |
 | 20 | **Shell** | Installs zsh, oh-my-zsh + plugins, sets zsh as the login shell |
 | 21 | **Standalone apps** | Links `installer/standalone/` into `~/.local/bin` |
-| 22 | **hyprtk-bar** | Runs the vendored bar installer (autostarted later by `autostart.lua`) |
+| 22 | **hyprtk-bar-qt** | Runs the vendored bar installer (autostarted later by `autostart.lua`; it also provisions the vendored file manager and terminal) |
 | 23 | **hyprtk-usb** | Builds the venv + GUI entry |
 | 24 | **Root config + sudoers** | Copies `configs/root/.` into `/root/`, installs sudoers drop-ins |
 | 25 | **Completion** | Prints the install log path, next steps, and any failed steps |

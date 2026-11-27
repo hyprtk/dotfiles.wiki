@@ -13,10 +13,10 @@ current wallpaper and renders it into every application's config through
 **templates**. Nothing is colour-configured by hand — change the wallpaper and
 the whole desktop follows.
 
-pywal16 is **bundled inside hyprtk-bar** at `installer/hyprtk-bar/vendor/pywal16`
+pywal16 is **bundled inside hyprtk-bar-qt** at `installer/hyprtk-bar-qt/vendor/pywal16`
 and exposed as the `wal` command by the bar's installer, so there is **no AUR or
 PyPI dependency** (`README.md:27`). The installer provisions it early with
-`installer/hyprtk-bar/install.sh --wal-only` (`1-install.sh:740`).
+`installer/hyprtk-bar-qt/install.sh --wal-only` (`1-install.sh:762`).
 
 ---
 
@@ -30,7 +30,7 @@ flowchart LR
     C --> R["colors-rofi-pywal.rasi → legacy (rofi retired)"]
     C --> S["swaylock-config → lock screen"]
     C --> M["matuwall-config.toml → wallpaper picker"]
-    C --> B["hyprtk-bar live palette"]
+    C --> B["the bar's live palette"]
     C --> I["change-icons.sh → recoloured Papirus"]
     C --> GTK["GTK / Xresources"]
 ```
@@ -62,7 +62,7 @@ Templates live in `configs/wal/templates/` and are rendered into
 | `colors-hyprland.lua` | `~/.cache/wal/colors-hyprland.lua` | `hypr/window.lua` border colours |
 | `colors-hyprland.conf` | `~/.cache/wal/hyprland-colors.conf` | legacy conf consumers |
 | `colors-rofi-pywal.rasi` | rofi theme | legacy — rofi was replaced by the in-bar launcher |
-| `colors-waybar.css` | `@define-color` block | hyprtk-bar / waybar CSS |
+| `colors-waybar.css` | `@define-color` block | the bar / legacy waybar CSS |
 | `colors-wlogout.css` | wlogout CSS | logout screen |
 | `matuwall-config.toml` | `~/.cache/wal/matuwall-config.toml` | matuwall picker |
 | `swaylock-config` | `~/.cache/wal/swaylock-config` | swaylock-effects |
@@ -118,8 +118,7 @@ sequenceDiagram
 All system theming — wallpaper, pywal, icons, swaylock, SDDM/GRUB — now lives
 in **hyprtk-bar-qt**'s **Theme Manager**, opened from the wallpaper glyph in the
 bar (`README.md:134`). It re-themes live from the pywal palette with no bar
-restart. See the **[hyprtk-bar-qt wiki ↗](https://github.com/hyprtk/hyprtk-bar-qt/wiki)**
-and the retired-bar page **[hyprtk-bar](hyprtk-bar)**.
+restart. See the **[hyprtk-bar-qt wiki ↗](https://github.com/hyprtk/hyprtk-bar-qt/wiki)**.
 
 ---
 
@@ -138,5 +137,5 @@ and the retired-bar page **[hyprtk-bar](hyprtk-bar)**.
 ## See also
 
 - **[Hyprland Configuration](Hyprland-Configuration)** — the border colours that consume the palette
-- **[hyprtk-bar](hyprtk-bar)** — the Theme Manager and live re-theming
+- **[hyprtk-bar-qt wiki ↗](https://github.com/hyprtk/hyprtk-bar-qt/wiki)** — the Theme Manager and live re-theming
 - **[Keybindings](Keybindings)** — wallpaper and clipboard binds

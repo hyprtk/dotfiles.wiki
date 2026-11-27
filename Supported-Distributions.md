@@ -1,7 +1,7 @@
 # Supported Distributions
 
 hyprtk targets **Hyprland sessions on any Linux distribution**. It is **not**
-cross-compositor: the dotfiles, keybindings and hyprtk-bar all drive Hyprland
+cross-compositor: the dotfiles, keybindings and hyprtk-bar-qt all drive Hyprland
 through `hyprctl` and the Hyprland event socket, so they will not run under
 GNOME/KDE/X11/sway (`PORTABILITY.md:3`).
 
@@ -86,13 +86,14 @@ on other families (the rest of the install continues) (`PORTABILITY.md:56`):
 | SDDM + Sugar-Candy theme | ✅ | ✅ (theme AUR) | ✅ (theme AUR) | ✅ (theme AUR) | ✅ SDDM | ✅ SDDM |
 | pywal16 (`wal`) | ✅ bundled | ✅ bundled | ✅ bundled | ✅ bundled | ✅ bundled | ✅ bundled |
 | Wallpaper daemon (`awww`) | ✅ AUR | ✅ source² | ✅ source² | ✅ source² | ✅ `swww` | ✅ `swww` |
-| hyprtk-bar | ✅ | ✅ | ✅ | ✅ | ✅ | ✅* |
+| hyprtk-bar-qt (Quickshell) | ✅ package | ✅⁵ source | ✅⁵ source | ✅⁵ source | ✅⁵ source | ✅⁵ source |
 
 `¹` Ubuntu: the installer adds the `cppiber/hyprland` PPA so Hyprland ≥ 0.55 is
 installed. `²` built from source by `awww-install.sh`. `³` Fedora packages
 Hyprland only in a COPR (`lionheartp/Hyprland`, then `solopasha/hyprland`).
-`⁴` built from source by `hyprland-src-install.sh`. `✅*` hyprtk-bar supports
-Alpine from edge (gtk-layer-shell ≥ 0.9).
+`⁴` built from source by `hyprland-src-install.sh`. `⁵` the bar needs Quickshell
+(Qt ≥ 6.6): only Arch/Gentoo/Nix package it, elsewhere `srcapps-install.sh`
+builds it — which rules out Debian 12, Ubuntu ≤ 24.04 and Mint 22 (Qt 6.4).
 
 ---
 
@@ -124,10 +125,11 @@ hyprctl configerrors               # empty
 hyprctl binds | grep -c dispatcher # > 0
 ```
 
-### gtk-layer-shell age
-hyprtk-bar needs gtk-layer-shell ≥ 0.9. Families below that floor (Debian ≤ 12,
-Ubuntu ≤ 24.04, Fedora ≤ 40, openSUSE Leap 15.x, Alpine ≤ 3.20) need a newer
-release or a source build; the bar's own installer warns (`PORTABILITY.md:142`).
+### Quickshell / Qt version
+hyprtk-bar-qt is a Quickshell app and needs **Qt ≥ 6.6**. Debian 12, Ubuntu ≤ 24.04
+and Mint 22 ship Qt 6.4, so the source build of Quickshell fails there with a
+clear warning (`installer/hyprtk-bar-qt/install.sh:154`); Arch, Gentoo and Nix
+package it outright.
 
 ### Wallpaper daemon (awww)
 `installer/scripts/awww-install.sh` acquires awww without the AUR: already

@@ -64,15 +64,16 @@ still stalls past the 10-minute cap, stop the updaters and re-run.
 
 ## The bar won't start / has a fixed palette
 
-- **gtk-layer-shell too old** — hyprtk-bar needs **≥ 0.9**. Older LTS releases
-  (Debian ≤ 12, Ubuntu ≤ 24.04, Fedora ≤ 40, openSUSE Leap 15.x, Alpine ≤ 3.20)
-  ship 0.5–0.8; the bar installer warns and prints the source-build steps
-  (`PORTABILITY.md:142`).
+- **Quickshell missing or Qt too old** — the bar runs on Quickshell and needs
+  **Qt ≥ 6.6**. Only Arch, Gentoo and Nix package it; every other family builds
+  it from source (`installer/scripts/srcapps-install.sh`), and the build fails
+  with a clear warning where the system Qt is older — Debian 12, Ubuntu ≤ 24.04
+  and Mint 22 ship Qt 6.4 (`installer/hyprtk-bar-qt/install.sh:154`).
 - **awww missing** — if the wallpaper daemon failed to build, the bar degrades to
   its fixed palette until awww is present. Re-run
   `bash installer/scripts/awww-install.sh` (see [Source Builds](Source-Builds)).
 - **Check the bar log** — the bar is started by `hypr/autostart.lua:10`; run
-  `~/.local/bin/hyprtk-bar` from a terminal to see its errors.
+  `~/.local/bin/hyprtk-bar-qt` from a terminal to see its errors.
 
 ---
 
@@ -173,7 +174,7 @@ wallpaper glyph in the bar for the Theme Manager. See
 [Theming and pywal16](Theming-and-pywal16).
 
 **How do I uninstall the bar?**
-`bash installer/hyprtk-bar/install.sh --uninstall` (`installer/hyprtk-bar/install.sh:36`).
+`bash installer/hyprtk-bar-qt/install.sh --uninstall` (`installer/hyprtk-bar-qt/install.sh:12`).
 There is no uninstaller for the dotfiles themselves — restore your `~/.config`
 backup.
 

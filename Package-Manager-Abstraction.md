@@ -5,7 +5,7 @@
 top-level `1-install.sh` source it (`installer/scripts/pkgmanager.sh:2`). It
 detects the host package manager and provides install / remove / query / AUR
 wrappers so the dotfiles install on any Linux distribution — the same model as
-`hyprtk-bar/install.sh`.
+`hyprtk-bar-qt/install.sh`.
 
 ---
 

@@ -11,7 +11,7 @@ that file — it is the source of truth.
 | Key | Action | Command |
 | --- | --- | --- |
 | `Super + Return` | Terminal | `alacritty` |
-| `Super + Space` | Start menu (in-bar) | `hyprtk-bar-menu-toggle.sh` |
+| `Super + Space` | Start menu (in-bar) | `hyprtk-bar-qt-menu-toggle` |
 | `Super + D` | App launcher (in-bar) | `hyprtk-bar-qt-launcher-toggle` |
 | `Super + Q` | Close window | `window.close` |
 | `Super + M` | Toggle fullscreen | `window.fullscreen` |
@@ -47,12 +47,13 @@ that file — it is the source of truth.
 | `Super + W` | Matuwall film-strip picker | `matuwall-toggle.sh` |
 | `Super + Shift + W` | Random wallpaper | `updatewal-awww.sh` |
 | `Super + Ctrl + W` | Wallpaper list (gum picker) | `wallpaper-awww.sh` |
-| `Super + Ctrl + C` | Clipboard history (bar) | `hyprtk-bar-clipboard-toggle.sh` |
-| `Super + Ctrl + M` | Arc menu (bar FAB) | `hyprtk-bar-arc-toggle.sh` |
+| `Super + Ctrl + C` | Clipboard history (bar) | `hyprtk-bar-qt-clipboard-toggle` |
+| `Super + Ctrl + M` | Arc menu (bar FAB) | `hyprtk-bar-qt-arc-toggle` |
 
 > The old waybar-theme binds (`Super + Ctrl + T`, `Super + Shift + B`) are gone:
-> all system theming now lives in **hyprtk-bar**'s Theme Manager, opened from the
-> wallpaper glyph in the bar (see [hyprtk-bar](hyprtk-bar)).
+> all system theming now lives in the bar's Theme Manager, opened from the
+> wallpaper glyph in the bar (see the
+> [hyprtk-bar-qt wiki ↗](https://github.com/hyprtk/hyprtk-bar-qt/wiki)).
 
 ---
 
@@ -92,8 +93,8 @@ that file — it is the source of truth.
 > Desktop widgets are the free-floating clock / weather / visualizer / disks /
 > network / CPU-RAM / sysinfo surfaces owned by the bar. `Super + left mouse`
 > stays window-drag; the widget move is compositor-side — a Hyprland bind runs
-> `hyprtk-bar-widget-move.sh` (see **[hyprtk-bar](hyprtk-bar)** and the
-> [bar wiki's Desktop Widgets page ↗](https://github.com/hyprtk/hyprtk-bar/wiki/Desktop-Widgets)).
+> `hyprtk-bar-qt-widget-move` (see the
+> [bar wiki's Desktop Widgets page ↗](https://github.com/hyprtk/hyprtk-bar-qt/wiki/Desktop-Widgets)).
 
 ---
 

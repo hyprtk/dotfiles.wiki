@@ -22,8 +22,7 @@ orchestrator.
 
 The rest of the suite — editor, calculator, screenshot, recorder, system manager,
 config manager and the ISO creator — is installed by `1-install.sh` from the
-vendored copies in `installer/`. The GTK3 `hyprtk-bar` is retired and archived;
-`hyprtk-bar-qt` replaced it in v1.5.0.
+vendored copies in `installer/`.
 
 ```mermaid
 graph TD

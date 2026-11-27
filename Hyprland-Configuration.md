@@ -45,7 +45,7 @@ graph LR
 | Module | Purpose | Source |
 | --- | --- | --- |
 | `environment.lua` | `WLR_*`, cursor theme/size, `GTK_THEME`, `XDG_SESSION_TYPE`, `TERMINAL=alacritty` | `hypr/environment.lua:5` |
-| `autostart.lua` | Starts awww, hyprsunset, hyprtk-bar, cliphist, nm-applet, blueman, wal, wob, polkit agent | `hypr/autostart.lua:5` |
+| `autostart.lua` | Starts awww, hyprsunset, hyprtk-bar-qt, cliphist, nm-applet, blueman, wal, wob, polkit agent | `hypr/autostart.lua:5` |
 | `input.lua` | Keyboard layout (`gb` default), `grp:win_space_toggle`, follow-mouse, touchpad | `hypr/input.lua:5` |
 | `monitors.lua` | A single `preferred`/`auto`/scale-1 monitor rule | `hypr/monitors.lua:9` |
 | `window.lua` | Gaps, border size, and the **pywal** active/inactive border gradients | `hypr/window.lua:40` |
@@ -99,7 +99,7 @@ entries:
 
 - `awww-daemon` — the wallpaper daemon
 - `hyprsunset --identity` — gamma-based brightness on monitors without a backlight
-- `~/.local/bin/hyprtk-bar` — the bar (it owns `org.freedesktop.Notifications`)
+- `~/.local/bin/hyprtk-bar-qt` — the bar (it owns `org.freedesktop.Notifications`)
 - `wl-paste --watch cliphist store` — clipboard history
 - `wal -R -q` — restore the last pywal palette
 - `wob` — volume/brightness OSD (via a FIFO at `/tmp/wobpipe`)
@@ -138,4 +138,4 @@ config errors. See [Theming and pywal16](Theming-and-pywal16).
 
 - **[Keybindings](Keybindings)** — the full key list
 - **[Theming and pywal16](Theming-and-pywal16)** — where the border colours come from
-- **[hyprtk-bar](hyprtk-bar)** — the bar autostarted by `autostart.lua`
+- **[hyprtk-bar-qt wiki ↗](https://github.com/hyprtk/hyprtk-bar-qt/wiki)** — the bar autostarted by `autostart.lua`

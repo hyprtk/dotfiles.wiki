@@ -12,7 +12,6 @@
 - [Keybindings](Keybindings)
 - [Hyprland Configuration](Hyprland-Configuration)
 - [Theming and pywal16](Theming-and-pywal16)
-- [hyprtk-bar (retired)](hyprtk-bar)
 - [hyprtk-usb](hyprtk-usb)
 - [Troubleshooting](Troubleshooting)
 

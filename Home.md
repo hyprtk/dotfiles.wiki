@@ -102,9 +102,9 @@ apps are documented in their own repositories and wikis:
 | **hyprtk-system-manager** | `hyprtk-settings`: displays, users, network, power, privacy | **[wiki ↗](https://github.com/hyprtk/hyprtk-system-manager/wiki)** |
 | **hyprtk-usb** | Write a hyprtk ISO to a USB stick (+ persistence) | [repository ↗](https://github.com/hyprtk/hyprtk-usb) |
 
-The GTK3 `hyprtk-bar` is retired and archived; `hyprtk-bar-qt` replaced it in
-v1.5.0. Within this wiki, see **[hyprtk-usb](hyprtk-usb)** for how the dotfiles
-vendor and install it.
+The bar, the file manager and the terminal are each vendored the same way — see
+**[Architecture](Architecture)** for the model and **[Installation](Installation)**
+for where the steps run.
 
 ---
 

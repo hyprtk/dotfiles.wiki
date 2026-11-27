@@ -26,7 +26,7 @@ flowchart TD
     I --> J["awww · hyprland-src · srcapps"]
     J --> K["pywal16 · icons · wallpaper"]
     K --> L["dotfile symlinks<br>configs/* → ~/.config"]
-    L --> M["zsh · standalone · hyprtk-bar · hyprtk-usb"]
+    L --> M["zsh · standalone · hyprtk-bar-qt · hyprtk-usb"]
     M --> N["root config · sudoers"]
     N --> O["completion + failure report"]
 ```
@@ -39,7 +39,7 @@ flowchart TD
   shell metacharacters, because the spinner runs commands through `bash -c`
   where a space would be re-parsed as code (`1-install.sh:23`).
 - **PATH fixup** — prepends `~/.local/bin` and appends `/usr/local/bin` so bare
-  `wal`/`hyprtk-bar` resolve on openSUSE and minimal installs (`1-install.sh:35`).
+  `wal`/`hyprtk-bar-qt` resolve on openSUSE and minimal installs (`1-install.sh:35`).
 - **Install log** — every phase writes to `$SCRIPT_DIR/install.log` via `log()`
   (`1-install.sh:46`).
 - **Failure accounting** — `HYPRTK_FAILED` collects the titles of steps that

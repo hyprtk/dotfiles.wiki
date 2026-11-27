@@ -68,7 +68,7 @@ installer is idempotent and non-fatal — a failure leaves the CLI/TUI untouched
 
 ## How it is vendored
 
-Like hyprtk-bar, hyprtk-usb is a **separate project**
+Like the bar and the file manager, hyprtk-usb is a **separate project**
 ([`hyprtk/hyprtk-usb`](https://github.com/hyprtk/hyprtk-usb)) whose artefacts are
 vendored into the dotfiles:
 
@@ -89,4 +89,4 @@ hand-edited in the vendored copy.
 ## See also
 
 - **[Installation](Installation)** — where this step runs in the installer
-- **[hyprtk-bar](hyprtk-bar)** — the other vendored companion project
+- **[Architecture](Architecture)** — how the vendored suite projects fit together
